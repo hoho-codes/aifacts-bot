@@ -409,6 +409,7 @@ def polish_fact_with_groq(raw_fact: str) -> str:
         "sounds made up, but...') rather than a plain statement of the fact. "
         "Aim for 30 to 40 words, two to three sentences, spoken-language "
         "tone, no hashtags, no emojis, no quotation marks. "
+        "Do not use any emojis or emoticons. "
         "Return ONLY the rewritten script, nothing else."
     )
 
